@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Unity3DExtractor.Core/Unity3DExtractor.Core.csproj" />
+    <Project Path="src/Unity3DExtractor/Unity3DExtractor.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Unity3DExtractor.Tests/Unity3DExtractor.Tests.csproj" />
+  </Folder>
+</Solution>
